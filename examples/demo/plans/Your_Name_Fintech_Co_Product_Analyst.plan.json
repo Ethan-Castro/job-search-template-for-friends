@@ -1,0 +1,44 @@
+{
+ "headline": "H001",
+ "about": "A001",
+ "entries": {
+  "co_a": [
+   "B001",
+   "B002",
+   "B005",
+   "B007"
+  ],
+  "co_b": [
+   "B008",
+   "B009"
+  ],
+  "lab": [
+   "B010",
+   "B012"
+  ],
+  "proj": [
+   "B020"
+  ]
+ },
+ "skills": [
+  {
+   "label": "L001",
+   "terms": [
+    "T001",
+    "T002",
+    "T003",
+    "T004"
+   ]
+  },
+  {
+   "label": "L002",
+   "terms": [
+    "T005",
+    "T006",
+    "T007"
+   ]
+  }
+ ],
+ "slug": "Your_Name_Fintech_Co_Product_Analyst",
+ "role_id": 5
+}

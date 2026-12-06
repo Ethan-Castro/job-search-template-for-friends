@@ -4,6 +4,18 @@ Your coding agent interviews you, reads your resume, finds open roles that fit, 
 
 Think of it like a recipe card system: your real experience is the pantry (the **fact bank**), each approved sentence is a labeled ingredient (the **ledger**), and each job gets its own recipe (a **plan**) that can only use ingredients from the shelf. Change one ingredient and every recipe that uses it updates.
 
+## What it looks like
+
+The same person's resume, tailored for two different roles. Every line on both pages comes from the same set of approved facts:
+
+![Two tailored resumes side by side](docs/screenshots/tailored-resumes.png)
+
+Every role in one page, with its resume, the posting link, and an Applied checkbox:
+
+![Job search gallery](docs/screenshots/gallery.png)
+
+*Screenshots use placeholder data: no real names or details.*
+
 ## What you get
 
 - `site/index.html`: a page to browse every role with its resume PDF and posting link, and tick off what you've applied to
@@ -55,5 +67,5 @@ Still, read each resume once before you send it. You know your story best.
 | `START_HERE.md` | The full instructions your agent follows |
 | `prompts/` | Instructions for helper agents: finding roles, fact-checking, tailoring, reviewing |
 | `tools/` | The scripts that build, check and track everything |
-| `examples/demo/` | A fully filled-in fictional example |
+| `examples/demo/` | A filled-in example with placeholder data (the one in the screenshots) |
 | `fonts/` | Source Sans Pro (SIL Open Font License) |

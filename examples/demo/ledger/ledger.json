@@ -1,29 +1,807 @@
-{"items": [
- {"id": "H001", "kind": "headline", "text": "DATA ANALYST | SQL, PYTHON & DASHBOARDS", "sources": "resume headline [R1]", "fact_groups": [], "org": "",
-  "votes": [{"judge": 1, "ruling": "supported", "reason": "Exact resume headline."}, {"judge": 2, "ruling": "supported", "reason": "Matches [R1]."}, {"judge": 3, "ruling": "supported", "reason": "Verbatim."}], "final": "supported"},
- {"id": "A001", "kind": "about", "text": "Data analyst who turns messy operational data into dashboards and forecasts that teams use every week, with SQL, Python and Tableau.", "sources": "resume summary [R1]; weekly use confirmed [Jordan, interview]", "fact_groups": [], "org": "",
-  "votes": [{"judge": 1, "ruling": "fair paraphrase"}, {"judge": 2, "ruling": "supported"}, {"judge": 3, "ruling": "fair paraphrase"}], "final": "fair paraphrase"},
- {"id": "B001", "kind": "bullet", "org": "northwind", "fact_groups": ["NW_DASH"], "text": "Built **12 Tableau dashboards** for clinic operations, cutting weekly reporting time from **6 hours to 1** for a team of 9 managers.", "sources": "fact_bank Northwind #1, #2",
-  "votes": [{"judge": 1, "ruling": "supported"}, {"judge": 2, "ruling": "supported"}, {"judge": 3, "ruling": "supported"}], "final": "supported"},
- {"id": "B002", "kind": "bullet", "org": "northwind", "fact_groups": ["NW_FORECAST"], "text": "Forecast patient volume for **40 clinics** with Python and SQL, helping schedulers reduce overtime hours by **15%** in one year.", "sources": "fact_bank Northwind #3",
-  "votes": [{"judge": 1, "ruling": "supported"}, {"judge": 2, "ruling": "supported"}, {"judge": 3, "ruling": "supported"}], "final": "supported"},
- {"id": "B003", "kind": "bullet", "org": "northwind", "fact_groups": ["NW_DASH"], "text": "Designed operations dashboards in Tableau that clinic managers use each week to track staffing and wait times.", "sources": "fact_bank Northwind #1",
-  "votes": [{"judge": 1, "ruling": "supported"}, {"judge": 2, "ruling": "fair paraphrase"}, {"judge": 3, "ruling": "supported"}], "final": "supported"},
- {"id": "B004", "kind": "bullet", "org": "northwind", "fact_groups": ["NW_LEAD"], "text": "Led the company's move to a cloud data warehouse.", "sources": "none",
-  "votes": [{"judge": 1, "ruling": "beyond the bank"}, {"judge": 2, "ruling": "beyond the bank"}, {"judge": 3, "ruling": "stretch"}], "final": "beyond the bank"},
- {"id": "B010", "kind": "bullet", "org": "civic_lab", "fact_groups": ["CL_SURVEY"], "text": "Cleaned and analyzed survey data from **3,000+ residents** in R, and co-wrote two public reports on housing costs.", "sources": "fact_bank Civic Lab #1",
-  "votes": [{"judge": 1, "ruling": "supported"}, {"judge": 2, "ruling": "supported"}, {"judge": 3, "ruling": "supported"}], "final": "supported"},
- {"id": "B020", "kind": "bullet", "org": "transit_dash", "fact_groups": ["TD"], "text": "Built a public dashboard of daily CTA delays from open data with Python and Streamlit, refreshed automatically each night.", "sources": "fact_bank Projects #1",
-  "votes": [{"judge": 1, "ruling": "supported"}, {"judge": 2, "ruling": "supported"}, {"judge": 3, "ruling": "supported"}], "final": "supported"},
- {"id": "L001", "kind": "skill_label", "text": "Analysis", "sources": "section label", "fact_groups": [], "org": "",
-  "votes": [{"judge": 1, "ruling": "supported"}, {"judge": 2, "ruling": "supported"}, {"judge": 3, "ruling": "supported"}], "final": "supported"},
- {"id": "L002", "kind": "skill_label", "text": "Tools", "sources": "section label", "fact_groups": [], "org": "",
-  "votes": [{"judge": 1, "ruling": "supported"}, {"judge": 2, "ruling": "supported"}, {"judge": 3, "ruling": "supported"}], "final": "supported"},
- {"id": "T001", "kind": "skill_term", "text": "SQL", "sources": "resume skills [R1]", "fact_groups": [], "org": "", "votes": [{"judge": 1, "ruling": "supported"}, {"judge": 2, "ruling": "supported"}, {"judge": 3, "ruling": "supported"}], "final": "supported"},
- {"id": "T002", "kind": "skill_term", "text": "Python (pandas)", "sources": "resume skills [R1]", "fact_groups": [], "org": "", "votes": [{"judge": 1, "ruling": "supported"}, {"judge": 2, "ruling": "supported"}, {"judge": 3, "ruling": "supported"}], "final": "supported"},
- {"id": "T003", "kind": "skill_term", "text": "R", "sources": "resume skills [R1]", "fact_groups": [], "org": "", "votes": [{"judge": 1, "ruling": "supported"}, {"judge": 2, "ruling": "supported"}, {"judge": 3, "ruling": "supported"}], "final": "supported"},
- {"id": "T004", "kind": "skill_term", "text": "Forecasting", "sources": "fact_bank Northwind #3", "fact_groups": [], "org": "", "votes": [{"judge": 1, "ruling": "supported"}, {"judge": 2, "ruling": "supported"}, {"judge": 3, "ruling": "supported"}], "final": "supported"},
- {"id": "T005", "kind": "skill_term", "text": "Tableau", "sources": "resume skills [R1]", "fact_groups": [], "org": "", "votes": [{"judge": 1, "ruling": "supported"}, {"judge": 2, "ruling": "supported"}, {"judge": 3, "ruling": "supported"}], "final": "supported"},
- {"id": "T006", "kind": "skill_term", "text": "Streamlit", "sources": "fact_bank Projects #1", "fact_groups": [], "org": "", "votes": [{"judge": 1, "ruling": "supported"}, {"judge": 2, "ruling": "supported"}, {"judge": 3, "ruling": "supported"}], "final": "supported"},
- {"id": "T007", "kind": "skill_term", "text": "Excel", "sources": "resume skills [R1]", "fact_groups": [], "org": "", "votes": [{"judge": 1, "ruling": "supported"}, {"judge": 2, "ruling": "supported"}, {"judge": 3, "ruling": "supported"}], "final": "supported"}
-]}
+{
+ "items": [
+  {
+   "id": "H001",
+   "kind": "headline",
+   "org": "",
+   "fact_groups": [],
+   "text": "DATA ANALYST | SQL, PYTHON & DASHBOARDS",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "H002",
+   "kind": "headline",
+   "org": "",
+   "fact_groups": [],
+   "text": "ANALYTICS ENGINEER | SQL, PYTHON & DATA PIPELINES",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "A001",
+   "kind": "about",
+   "org": "",
+   "fact_groups": [],
+   "text": "Data analyst who turns messy operational data into dashboards and forecasts that teams use every week, with SQL, Python and Tableau.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "A002",
+   "kind": "about",
+   "org": "",
+   "fact_groups": [],
+   "text": "Builds reliable data pipelines and clean, tested data models in SQL and Python, so teams can trust the numbers in their dashboards.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "B001",
+   "kind": "bullet",
+   "org": "co_a",
+   "fact_groups": [
+    "DASH"
+   ],
+   "text": "Built **12 Tableau dashboards** for operations, cutting weekly reporting time from **6 hours to 1** for a team of 9 managers.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "B002",
+   "kind": "bullet",
+   "org": "co_a",
+   "fact_groups": [
+    "FORECAST"
+   ],
+   "text": "Forecast weekly demand for **40 locations** with Python and SQL, helping schedulers reduce overtime hours by **15%** in one year.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "B003",
+   "kind": "bullet",
+   "org": "co_a",
+   "fact_groups": [
+    "PIPE"
+   ],
+   "text": "Automated **nightly SQL pipelines** that feed every operations dashboard, replacing manual spreadsheet exports and cutting data errors.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "B004",
+   "kind": "bullet",
+   "org": "co_a",
+   "fact_groups": [
+    "MODELS"
+   ],
+   "text": "Rebuilt reporting tables into tested, documented SQL models, so dashboard numbers match finance reports every month.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "B005",
+   "kind": "bullet",
+   "org": "co_a",
+   "fact_groups": [
+    "STAKE"
+   ],
+   "text": "Partner with operations leads to define metrics and turn their questions into weekly reports and ad hoc analyses.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "B006",
+   "kind": "bullet",
+   "org": "co_a",
+   "fact_groups": [
+    "DASH"
+   ],
+   "text": "Designed operations dashboards in Tableau that managers use each week to track staffing and wait times.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "B007",
+   "kind": "bullet",
+   "org": "co_a",
+   "fact_groups": [
+    "QA"
+   ],
+   "text": "Set up automated data quality checks that flag missing or late data before reports go out each morning.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "B008",
+   "kind": "bullet",
+   "org": "co_b",
+   "fact_groups": [
+    "CHURN"
+   ],
+   "text": "Analyzed **two years** of customer data in SQL to find the top drivers of cancellations, and presented findings to the marketing team.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "B009",
+   "kind": "bullet",
+   "org": "co_b",
+   "fact_groups": [
+    "EXCEL"
+   ],
+   "text": "Replaced a manual Excel report with an automated Python script, saving the team about **4 hours** each week.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "B012",
+   "kind": "bullet",
+   "org": "lab",
+   "fact_groups": [
+    "VIZ"
+   ],
+   "text": "Made charts and maps for research briefs read by local officials, using R and ggplot2.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "B010",
+   "kind": "bullet",
+   "org": "lab",
+   "fact_groups": [
+    "SURVEY"
+   ],
+   "text": "Cleaned and analyzed survey data from **3,000+ respondents** in R, and co-wrote two public reports on housing costs.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "B011",
+   "kind": "bullet",
+   "org": "lab",
+   "fact_groups": [
+    "SCRAPE"
+   ],
+   "text": "Wrote Python scripts to collect and clean public records data, building a reusable dataset for three research projects.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "B020",
+   "kind": "bullet",
+   "org": "proj",
+   "fact_groups": [
+    "TD"
+   ],
+   "text": "Built a public dashboard of daily transit delays from open data with Python and Streamlit, refreshed automatically each night.",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "L001",
+   "kind": "skill_label",
+   "org": "",
+   "fact_groups": [],
+   "text": "Analysis",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "L002",
+   "kind": "skill_label",
+   "org": "",
+   "fact_groups": [],
+   "text": "Tools",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "L003",
+   "kind": "skill_label",
+   "org": "",
+   "fact_groups": [],
+   "text": "Data Engineering",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "T001",
+   "kind": "skill_term",
+   "org": "",
+   "fact_groups": [],
+   "text": "SQL",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "T002",
+   "kind": "skill_term",
+   "org": "",
+   "fact_groups": [],
+   "text": "Python (pandas)",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "T003",
+   "kind": "skill_term",
+   "org": "",
+   "fact_groups": [],
+   "text": "R",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "T004",
+   "kind": "skill_term",
+   "org": "",
+   "fact_groups": [],
+   "text": "Forecasting",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "T005",
+   "kind": "skill_term",
+   "org": "",
+   "fact_groups": [],
+   "text": "Tableau",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "T006",
+   "kind": "skill_term",
+   "org": "",
+   "fact_groups": [],
+   "text": "Streamlit",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "T007",
+   "kind": "skill_term",
+   "org": "",
+   "fact_groups": [],
+   "text": "Excel",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "T008",
+   "kind": "skill_term",
+   "org": "",
+   "fact_groups": [],
+   "text": "Data Modeling",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "T009",
+   "kind": "skill_term",
+   "org": "",
+   "fact_groups": [],
+   "text": "Git",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 2,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    },
+    {
+     "judge": 3,
+     "ruling": "supported",
+     "reason": "Matches the fact bank."
+    }
+   ],
+   "final": "supported"
+  },
+  {
+   "id": "T010",
+   "kind": "skill_term",
+   "org": "",
+   "fact_groups": [],
+   "text": "Airflow",
+   "sources": "fact_bank",
+   "votes": [
+    {
+     "judge": 1,
+     "ruling": "ask first"
+    },
+    {
+     "judge": 2,
+     "ruling": "ask first"
+    },
+    {
+     "judge": 3,
+     "ruling": "ask first"
+    }
+   ],
+   "final": "ask first"
+  }
+ ]
+}

@@ -1,9 +1,0 @@
-{"slug": "Jordan_Rivera_Example_Health_Co_Operations_Data_Analyst", "role_id": 1, "fit_score": 8,
- "must_haves": [
-  {"text": "Build and maintain operational dashboards", "status": "covered", "evidence": "B001, T005"},
-  {"text": "SQL and Python for analysis", "status": "covered", "evidence": "B002, T001, T002"},
-  {"text": "Forecasting or capacity planning", "status": "covered", "evidence": "B002, T004"},
-  {"text": "Experience with dbt", "status": "missed", "evidence": "Not in the fact bank"}],
- "accuracy_issues": [], "voice_issues": [], "better_choices": [],
- "questions": ["Have you used dbt at work or in a project? This posting asks for it."],
- "verdict": "pass"}

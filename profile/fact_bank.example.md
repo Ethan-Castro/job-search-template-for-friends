@@ -11,21 +11,21 @@ Sources:
 - Email, phone, city, links [R1]
 
 ## Education
-- Lakeview State University, B.S. Economics, Minor in Statistics, May 2023 [R1]
+- State University, B.S. Economics, Minor in Statistics, May 2023 [R1]
 - GPA 3.6 [R2]. Candidate prefers not to show it [interview 2026-12-04]
 
-## Northwind Health, Data Analyst, July 2023 to present [R1]
-1. Builds Tableau dashboards for clinic operations; 12 dashboards in use [R1] [interview 2026-12-04]
-2. Weekly reporting time dropped from about 6 hours to about 1 for 9 clinic managers [interview 2026-12-04]
-3. Forecasts patient volume for 40 clinics with Python and SQL; overtime hours fell 15% the following year [R1]
+## Company A, Data Analyst, July 2023 to present [R1]
+1. Builds Tableau dashboards for operations; 12 dashboards in use [R1] [interview 2026-12-04]
+2. Weekly reporting time dropped from about 6 hours to about 1 for 9 managers [interview 2026-12-04]
+3. Forecasts weekly demand for 40 locations with Python and SQL; overtime hours fell 15% the following year [R1]
 4. ...
 
-## Lakeview Civic Data Lab, Research Assistant, Sept 2021 to May 2023 [R1]
-1. Cleaned and analyzed survey data from 3,000+ residents in R [R1]
+## University Research Lab, Research Assistant, Sept 2021 to May 2023 [R1]
+1. Cleaned and analyzed survey data from 3,000+ respondents in R [R1]
 2. Co-wrote two public reports on housing costs [R2]
 
 ## Projects
-1. Chicago Transit Delays Dashboard: Python + Streamlit, open CTA data, refreshes nightly [interview 2026-12-04]
+1. Public Transit Delays Dashboard: Python + Streamlit, open transit data, refreshes nightly [interview 2026-12-04]
 
 ## Skills (listed on the resume)
 - SQL, Python (pandas), R, Tableau, Excel [R1]

@@ -11,7 +11,7 @@
 - Skip titles with: Senior, Staff, Principal, Lead, Manager, Director
 
 ## Location
-- Chicago metro, hybrid or on-site
+- Your city's metro area, hybrid or on-site
 - Fully remote in the US
 - Not relocating
 
@@ -20,8 +20,8 @@
 - Keep roles that don't post pay (mark "Not posted").
 
 ## Companies
-- Excited about: healthcare, civic tech, transit
-- Exclude: Northwind Health (current employer)
+- Excited about: healthcare, software, transit
+- Exclude: Company A (current employer)
 
 ## Deal breakers
 - No roles that require travel over 25%
@@ -35,7 +35,7 @@
 - Show graduation year: yes. GPA: no
 - Voice: no em dashes, no colons in bullets, no "not X but Y", avoid "synergy" and "results-driven"
 - Emphasize: dashboards and forecasting work
-- Don't show: the 2020 retail job
+- Don't show: an old part-time job
 
 ## Never say
 - Anything implying management experience

@@ -1,39 +1,106 @@
 {
- "_note": "Fictional demo person. Copy this shape for profile/candidate.json.",
- "name": {"first": "JORDAN", "last": "RIVERA"},
+ "_note": "Placeholder demo profile. Copy this shape for profile/candidate.json.",
+ "name": {
+  "first": "YOUR",
+  "last": "NAME"
+ },
  "contact": {
-  "email": "jordan.rivera@example.com",
-  "phone": "(555) 010-2030",
-  "location": "Chicago, IL",
+  "email": "you@example.com",
+  "phone": "(555) 555-0100",
+  "location": "City, ST",
   "links": [
-   {"text": "LinkedIn", "url": "https://www.linkedin.com/in/example"},
-   {"text": "Portfolio", "url": "https://example.com"}
+   {
+    "text": "LinkedIn",
+    "url": "https://example.com"
+   },
+   {
+    "text": "Portfolio",
+    "url": "https://example.com"
+   }
   ]
  },
  "education": [
-  {"school": "Lakeview State University", "place": "Chicago, Illinois",
-   "degree": "B.S. in Economics | Minor in Statistics", "date": "May 2023"}
+  {
+   "school": "State University",
+   "place": "City, State",
+   "degree": "B.S. in Economics | Minor in Statistics",
+   "date": "May 2023"
+  }
  ],
  "experience": [
-  {"key": "northwind", "org": "Northwind Health", "place": "Chicago, Illinois", "required": true,
-   "roles": [{"title": "Data Analyst", "dates": "July 2023 – Present"}]},
-  {"key": "civic_lab", "org": "Lakeview Civic Data Lab", "place": "Chicago, Illinois", "required": true,
-   "roles": [{"title": "Research Assistant", "dates": "September 2021 – May 2023"}]}
+  {
+   "key": "co_a",
+   "org": "Company A",
+   "place": "City, State",
+   "required": true,
+   "roles": [
+    {
+     "title": "Data Analyst",
+     "dates": "July 2023 – Present"
+    }
+   ]
+  },
+  {
+   "key": "co_b",
+   "org": "Company B",
+   "place": "City, State",
+   "required": true,
+   "roles": [
+    {
+     "title": "Data Analytics Intern",
+     "dates": "June 2022 – August 2022"
+    }
+   ]
+  },
+  {
+   "key": "lab",
+   "org": "University Research Lab",
+   "place": "City, State",
+   "required": true,
+   "roles": [
+    {
+     "title": "Research Assistant",
+     "dates": "September 2021 – May 2023"
+    }
+   ]
+  }
  ],
  "projects": [
-  {"key": "transit_dash", "org": "Chicago Transit Delays Dashboard", "place": "", "required": false}
+  {
+   "key": "proj",
+   "org": "Public Transit Delays Dashboard",
+   "place": "",
+   "required": false
+  }
  ],
  "extra_sections": [
-  {"title": "Certifications", "lines": ["Google Data Analytics Professional Certificate"]}
+  {
+   "title": "Certifications",
+   "lines": [
+    "Data Analytics Professional Certificate"
+   ]
+  }
  ],
- "section_order": ["About", "Experience", "Projects", "Education", "Skills", "Certifications"],
+ "section_order": [
+  "About",
+  "Experience",
+  "Projects",
+  "Education",
+  "Skills",
+  "Certifications"
+ ],
  "rules": {
-  "banned_chars": ["—"],
+  "banned_chars": [
+   "—"
+  ],
   "no_colons_in_bullets": true,
   "no_contrast_phrasing": true,
   "hide_graduation_year": false,
-  "banned_phrases": ["synergy", "results-driven"],
-  "skills_lines": [2, 3],
+  "banned_phrases": [],
+  "skills_lines": [
+   2,
+   3
+  ],
   "max_pages": 1
  },
  "style": {
@@ -42,6 +109,11 @@
   "contact_pt": 10.1,
   "name_pt": 18,
   "line_pt": 13.9,
-  "margins_in": {"top": 0.5, "bottom": 0.4, "left": 0.5, "right": 0.46}
+  "margins_in": {
+   "top": 0.5,
+   "bottom": 0.4,
+   "left": 0.5,
+   "right": 0.46
+  }
  }
 }

@@ -1,0 +1,44 @@
+{
+ "headline": "H002",
+ "about": "A002",
+ "entries": {
+  "co_a": [
+   "B003",
+   "B004",
+   "B007",
+   "B001"
+  ],
+  "co_b": [
+   "B009",
+   "B008"
+  ],
+  "lab": [
+   "B011",
+   "B010"
+  ],
+  "proj": [
+   "B020"
+  ]
+ },
+ "skills": [
+  {
+   "label": "L003",
+   "terms": [
+    "T001",
+    "T002",
+    "T008",
+    "T009"
+   ]
+  },
+  {
+   "label": "L002",
+   "terms": [
+    "T005",
+    "T006",
+    "T007"
+   ]
+  }
+ ],
+ "slug": "Your_Name_Software_Co_Analytics_Engineer",
+ "role_id": 2
+}
