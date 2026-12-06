@@ -1,0 +1,8 @@
+{
+ "slug": "Jordan_Rivera_Example_Health_Co_Operations_Data_Analyst",
+ "role_id": 1,
+ "headline": "H001",
+ "about": "A001",
+ "entries": {"northwind": ["B001", "B002"], "civic_lab": ["B010"], "transit_dash": ["B020"]},
+ "skills": [{"label": "L001", "terms": ["T001", "T002", "T003", "T004"]}, {"label": "L002", "terms": ["T005", "T006", "T007"]}]
+}

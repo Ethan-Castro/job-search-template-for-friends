@@ -1,0 +1,8 @@
+[
+ {"id": 1, "company": "Example Health Co", "role": "Operations Data Analyst", "location": "Chicago, IL", "workplace": "Hybrid",
+  "pay_posted": "$78,000 - $95,000", "pay_min_k": 78, "pay_max_k": 95, "years_asked": "1-3", "fit": "Strong",
+  "why_fit": "Healthcare operations dashboards and forecasting match Northwind work directly.",
+  "gaps": "Asks for dbt, which the resume doesn't show.", "link": "https://example.com/jobs/123",
+  "posting_file": "postings/example__123.md", "posted_date": "2026-11-20", "verified_open": "2026-12-01",
+  "slug": "Jordan_Rivera_Example_Health_Co_Operations_Data_Analyst", "status": "To apply"}
+]

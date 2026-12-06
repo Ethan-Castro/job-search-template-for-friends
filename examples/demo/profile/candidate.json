@@ -1,0 +1,47 @@
+{
+ "_note": "Fictional demo person. Copy this shape for profile/candidate.json.",
+ "name": {"first": "JORDAN", "last": "RIVERA"},
+ "contact": {
+  "email": "jordan.rivera@example.com",
+  "phone": "(555) 010-2030",
+  "location": "Chicago, IL",
+  "links": [
+   {"text": "LinkedIn", "url": "https://www.linkedin.com/in/example"},
+   {"text": "Portfolio", "url": "https://example.com"}
+  ]
+ },
+ "education": [
+  {"school": "Lakeview State University", "place": "Chicago, Illinois",
+   "degree": "B.S. in Economics | Minor in Statistics", "date": "May 2023"}
+ ],
+ "experience": [
+  {"key": "northwind", "org": "Northwind Health", "place": "Chicago, Illinois", "required": true,
+   "roles": [{"title": "Data Analyst", "dates": "July 2023 – Present"}]},
+  {"key": "civic_lab", "org": "Lakeview Civic Data Lab", "place": "Chicago, Illinois", "required": true,
+   "roles": [{"title": "Research Assistant", "dates": "September 2021 – May 2023"}]}
+ ],
+ "projects": [
+  {"key": "transit_dash", "org": "Chicago Transit Delays Dashboard", "place": "", "required": false}
+ ],
+ "extra_sections": [
+  {"title": "Certifications", "lines": ["Google Data Analytics Professional Certificate"]}
+ ],
+ "section_order": ["About", "Experience", "Projects", "Education", "Skills", "Certifications"],
+ "rules": {
+  "banned_chars": ["—"],
+  "no_colons_in_bullets": true,
+  "no_contrast_phrasing": true,
+  "hide_graduation_year": false,
+  "banned_phrases": ["synergy", "results-driven"],
+  "skills_lines": [2, 3],
+  "max_pages": 1
+ },
+ "style": {
+  "font": "Source Sans Pro",
+  "body_pt": 11,
+  "contact_pt": 10.1,
+  "name_pt": 18,
+  "line_pt": 13.9,
+  "margins_in": {"top": 0.5, "bottom": 0.4, "left": 0.5, "right": 0.46}
+ }
+}
